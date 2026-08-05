@@ -1,8 +1,8 @@
-# Lab M2.09 - Troubleshooting and Debugging
+# Lab M2.09 - Troubleshooting and Debugging 
 
 **Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-troubleshooting-debug](https://github.com/cloud-engineering-bootcamp/ce-lab-troubleshooting-debug)
 
-**Activity Type:** Individual  
+**Activity Type:** Individual
 **Estimated Time:** 45-60 minutes
 
 ## Learning Objectives
@@ -18,6 +18,7 @@
 You're given scenarios with intentionally broken configurations. Find and fix each issue:
 
 ### Scenario 1: Can't SSH to Instance
+
 - Instance is running
 - Security group looks correct
 - Connection times out
@@ -25,6 +26,7 @@ You're given scenarios with intentionally broken configurations. Find and fix ea
 **Your job:** Diagnose and fix
 
 ### Scenario 2: Website Not Loading
+
 - Can SSH to instance
 - Application is running
 - curl localhost:80 works
@@ -33,6 +35,7 @@ You're given scenarios with intentionally broken configurations. Find and fix ea
 **Your job:** Diagnose and fix
 
 ### Scenario 3: Application Crashes
+
 - Starts successfully
 - Crashes after 30 seconds
 - Error: "Cannot connect to database"
@@ -67,6 +70,7 @@ ss -tuln | grep PORT
 **Submission Type:** GitHub Repository
 
 Create a **public** GitHub repository named `ce-lab-troubleshooting` containing:
+
 - `TROUBLESHOOTING-GUIDE.md` - Your methodology
 - `scenario-1-solution.md` - How you fixed scenario 1
 - `scenario-2-solution.md` - How you fixed scenario 2
@@ -75,6 +79,7 @@ Create a **public** GitHub repository named `ce-lab-troubleshooting` containing:
 - Screenshots of before/after
 
 ## Grading: 100 points
+
 - Scenario solutions: 60pts (20 each)
 - Troubleshooting methodology: 20pts
 - Documentation: 20pts
